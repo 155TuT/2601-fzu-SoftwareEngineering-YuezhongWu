@@ -53,7 +53,9 @@
 
 林叶鑫已登记首次保存、原样重发和修订冲突的回执。20 项共享契约用例已在内存、SharedPreferences 和 Room 三套仓储上跑通。周恪玄的 SQLite 分支也已通过双入口复验。在 Android 模拟器上从首页和系统分享各存一条原话，强制停止应用，再保留数据升级并冷启动，两条记录的原文和入口都能从详情找回。[原始回执 #20](https://github.com/155TuT/PebblePile/pull/20) · [共享契约用例 #23](https://github.com/155TuT/PebblePile/pull/23) · [SQLite 仓储 #26](https://github.com/155TuT/PebblePile/pull/26)
 
-郑嘉文已交删除预览、确认删除和移除来源引用的接口。#8 的保存入口已接 Room 任务表，首页和系统分享都按回执中的任务编号唤醒 Worker。删除清理在模拟器冷启动后从原检查点完成，再次重开仍只有一份清理任务。林叶鑫可以用固定返回值复验整理中断和迟到结果。张洋交付算法后，陈飞扬接入阶段接口，郑嘉文核对证据与修订。[删除契约 #21](https://github.com/155TuT/PebblePile/pull/21) · [调度核心 #24](https://github.com/155TuT/PebblePile/pull/24) · [复验步骤 #25](https://github.com/155TuT/PebblePile/pull/25) · [任务与清理联调 #27](https://github.com/155TuT/PebblePile/pull/27)
+郑嘉文已交删除预览、确认删除和移除来源引用的接口。#8 的保存入口已接 Room 任务表，首页和系统分享都按回执中的任务编号唤醒 Worker。删除清理在模拟器冷启动后从原检查点完成，再次重开仍只有一份清理任务。[删除契约 #21](https://github.com/155TuT/PebblePile/pull/21) · [调度核心 #24](https://github.com/155TuT/PebblePile/pull/24) · [复验步骤 #25](https://github.com/155TuT/PebblePile/pull/25) · [任务与清理联调 #27](https://github.com/155TuT/PebblePile/pull/27)
+
+张洋的饮食算法已通过离线回放。四个晚餐提问各跑三次，候选顺序稳定，引用均能按来源版本找回原话。本人把“优先省事”限定到工作日加班后，周六加班首选轻食便当，周四加班仍首选盖饭。#28 合入后，陈飞扬把抽取、更新和排序接入整理任务，郑嘉文核对提交时的来源与偏好修订，林叶鑫用同一组提问复验。[饮食算法与回放基线 #28](https://github.com/155TuT/PebblePile/pull/28)
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 12, "rankSpacing": 32, "padding": 5, "wrappingWidth": 150}}}%%
@@ -96,8 +98,9 @@ flowchart TD
     jobStore --> cleanup
     jobStore --> recover["陈飞扬、林叶鑫<br/>结束进程再重开，核对检查点和结果条数"]:::ready
     recoveryCases --> recover
-    api --> algorithm["张洋 #9、郑嘉文 #6 对齐字段<br/>张洋交饮食算法与排序基线<br/>林叶鑫回放并核对原话"]
-    recover --> integration["陈飞扬接入算法<br/>郑嘉文核对证据与修订"]
+    api --> algorithm["张洋 #9 交饮食算法与排序基线<br/>4 个提问各回放 3 次，原话与顺序通过"]:::ready
+    sample --> algorithm
+    recover --> integration["陈飞扬 #8 接入抽取、更新和排序<br/>郑嘉文 #6 核对证据与修订"]
     algorithm --> integration
     integration --> dinner["陈柯男接建议、反馈与纠正<br/>林叶鑫走通晚餐流程"]
     entries --> dinner
