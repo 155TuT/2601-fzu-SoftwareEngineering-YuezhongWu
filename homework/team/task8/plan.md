@@ -49,11 +49,11 @@
 
 图中绿色节点（`:::ready`）表示产物已交付。箭头从交付人指向接手人，多条箭头汇入时等各项产物齐备。陈柏睿已把马晨曦的组件接入首页和记录库，陈柯男已接入系统分享和详情。360 dp 纵向模拟器上，常规和 200% 字号各通过 32 项设备用例。从两个入口离线保存的原话，结束进程后都能从记录库找回。[组件与截图 #18](https://github.com/155TuT/PebblePile/pull/18) · [前端接入 #22](https://github.com/155TuT/PebblePile/pull/22) · [合并前复验记录](https://github.com/155TuT/PebblePile/blob/bc8b2d949b4c37a561eb232629a37053e204f287/android/ISSUE4_VERIFICATION.md)
 
-#22 已合入。首测手机已安装并启动 CI 调试包，大字号、键盘和 TalkBack 检查已完成。李宗欣接后续打包，组件和测试问题分别由马晨曦、林叶鑫跟进。周恪玄交付 SQLite 后，两位前端再从首页和分享各保存一条原话，按各自的编号复验落库和重开。
+#22 已合入。首测手机已安装并启动 CI 调试包，大字号、键盘和 TalkBack 检查已完成。李宗欣接后续打包，组件和测试问题分别由马晨曦、林叶鑫跟进。
 
-林叶鑫已登记首次保存、原样重发和修订冲突的回执。#23 把 20 项共享契约用例交给 #7，同一套用例已在内存仓储和 Android 的 SharedPreferences 仓储上跑通。周恪玄交付 SQLite 后，林叶鑫用新仓储重跑，再关闭并重开数据库，核对原话、来源版本、任务和首次回执。陈飞扬可继续接调度，张洋和郑嘉文核对候选与证据字段，林金晶并行做竞品实测和访谈。[原始回执 #20](https://github.com/155TuT/PebblePile/pull/20) · [共享契约用例 #23](https://github.com/155TuT/PebblePile/pull/23)
+林叶鑫已登记首次保存、原样重发和修订冲突的回执。20 项共享契约用例已在内存、SharedPreferences 和 Room 三套仓储上跑通。周恪玄的 SQLite 分支也已通过双入口复验。在 Android 模拟器上从首页和系统分享各存一条原话，强制停止应用，再保留数据升级并冷启动，两条记录的原文和入口都能从详情找回。[原始回执 #20](https://github.com/155TuT/PebblePile/pull/20) · [共享契约用例 #23](https://github.com/155TuT/PebblePile/pull/23) · [SQLite 仓储 #26](https://github.com/155TuT/PebblePile/pull/26)
 
-郑嘉文已交删除预览、确认删除和移除来源引用的接口。8 项删除契约用例已通过，Android 模拟器上也已核对重开后读到的任务和原回执。#21 合入后，周恪玄接 SQLite 隔离事务，陈飞扬用落库的任务接清理检查点，林叶鑫复验中断恢复和旧结果回写。[删除契约 #21](https://github.com/155TuT/PebblePile/pull/21)
+郑嘉文已交删除预览、确认删除和移除来源引用的接口。#8 的保存入口已接 Room 任务表，首页和系统分享都按回执中的任务编号唤醒 Worker。删除清理在模拟器冷启动后从原检查点完成，再次重开仍只有一份清理任务。林叶鑫可以用固定返回值复验整理中断和迟到结果。张洋交付算法后，陈飞扬接入阶段接口，郑嘉文核对证据与修订。[删除契约 #21](https://github.com/155TuT/PebblePile/pull/21) · [调度核心 #24](https://github.com/155TuT/PebblePile/pull/24) · [复验步骤 #25](https://github.com/155TuT/PebblePile/pull/25) · [任务与清理联调 #27](https://github.com/155TuT/PebblePile/pull/27)
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 12, "rankSpacing": 32, "padding": 5, "wrappingWidth": 150}}}%%
@@ -81,18 +81,21 @@ flowchart TD
     prep --> research["林金晶 #2<br/>实测两款竞品并访谈用户<br/>整理回访任务"]
 
     api --> deletion["郑嘉文 #6<br/>交删除预览、确认和移除引用接口<br/>8 项删除契约用例通过"]:::ready
-    api --> db["周恪玄 #7 交 SQLite 仓储<br/>郑嘉文接事务读写"]
-    db --> sqliteTests["林叶鑫 #10、周恪玄 #7<br/>用 SQLite 复跑契约，核对关库重开"]
+    api --> db["周恪玄 #7 交 Room + SQLite 仓储<br/>郑嘉文接事务读写"]:::ready
+    db --> sqliteTests["林叶鑫 #10 的 20 项共享契约在 Room 通过<br/>周恪玄 #7 的文件库关库重开通过"]:::ready
     suite --> sqliteTests
-    deletion --> deletionDb["周恪玄 #7<br/>在同一 SQLite 事务保存<br/>删除标记、回执和清理任务"]
+    deletion --> deletionDb["周恪玄 #7 的 SQLite 隔离事务通过<br/>删除标记、回执和清理任务一起提交或回滚"]:::ready
     db --> deletionDb
-    components --> entries["陈柏睿、陈柯男<br/>用 SQLite 复验两个入口<br/>重开后按编号找回原话"]
+    components --> entries["陈柏睿的首页、陈柯男的分享均已写入 SQLite<br/>强停后冷启动，两条原话和来源均可查"]:::ready
     db --> entries
-    api --> jobs["陈飞扬 #8<br/>接任务领取、检查点和重试"]
-    deletionDb --> cleanup["陈飞扬 #8 按检查点续跑清理<br/>林叶鑫 #10 复验重开回查<br/>和迟到结果处理"]
-    jobs --> cleanup
-    db --> recover["陈飞扬、林叶鑫<br/>用真实任务表验证中断恢复"]
-    jobs --> recover
+    api --> jobs["陈飞扬 #8 交调度核心和 WorkManager 适配器<br/>领取、检查点、暂停和重试通过"]:::ready
+    suite --> recoveryCases["陈飞扬 #8 交中断与恢复的复验步骤<br/>林叶鑫 #10 接用例"]:::ready
+    deletionDb --> cleanup["陈飞扬 #8 · 删除清理<br/>冷启动从原检查点完成，再次唤醒仍为同一任务"]:::ready
+    db --> jobStore["陈飞扬 #8 · Room 任务表<br/>首页和分享按保存回执中的编号唤醒 Worker"]:::ready
+    jobs --> jobStore
+    jobStore --> cleanup
+    jobStore --> recover["陈飞扬、林叶鑫<br/>结束进程再重开，核对检查点和结果条数"]:::ready
+    recoveryCases --> recover
     api --> algorithm["张洋 #9、郑嘉文 #6 对齐字段<br/>张洋交饮食算法与排序基线<br/>林叶鑫回放并核对原话"]
     recover --> integration["陈飞扬接入算法<br/>郑嘉文核对证据与修订"]
     algorithm --> integration
@@ -102,6 +105,7 @@ flowchart TD
 
     dinner --> candidate["李宗欣 #11<br/>构建 0.1.0 签名候选包<br/>交运行编号、提交号和 SHA-256"]
     sqliteTests --> candidate
+    cleanup --> candidate
     componentDevice --> candidate
     candidate --> qa["林叶鑫用候选包做真机回归<br/>交测试报告和 SHA-256"]
     candidate --> trial["林金晶用同一候选包回访<br/>交试用记录和问题"]
