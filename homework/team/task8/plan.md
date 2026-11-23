@@ -55,7 +55,9 @@
 
 郑嘉文已交删除预览、确认删除和移除来源引用的接口。#8 的保存入口已接 Room 任务表，首页和系统分享都按回执中的任务编号唤醒 Worker。删除清理在模拟器冷启动后从原检查点完成，再次重开仍只有一份清理任务。[删除契约 #21](https://github.com/155TuT/PebblePile/pull/21) · [调度核心 #24](https://github.com/155TuT/PebblePile/pull/24) · [复验步骤 #25](https://github.com/155TuT/PebblePile/pull/25) · [任务与清理联调 #27](https://github.com/155TuT/PebblePile/pull/27)
 
-张洋的饮食算法已通过离线回放。四个晚餐提问各跑三次，候选顺序稳定，引用均能按来源版本找回原话。本人把“优先省事”限定到工作日加班后，周六加班首选轻食便当，周四加班仍首选盖饭。#28 合入后，陈飞扬把抽取、更新和排序接入整理任务，郑嘉文核对提交时的来源与偏好修订，林叶鑫用同一组提问复验。[饮食算法与回放基线 #28](https://github.com/155TuT/PebblePile/pull/28)
+张洋用四个晚餐提问各回放三次，候选顺序稳定，引用都能按来源版本找回原话。用户把“优先省事”限定到工作日加班后，周六加班首选轻食便当，周四加班仍首选盖饭。#8 已把抽取、偏好更新和排序接入 Worker，模拟器上的晚餐提问能查到候选顺序和两条经历的原话。[饮食算法与回放基线 #28](https://github.com/155TuT/PebblePile/pull/28) · [调度接入与交接 #29](https://github.com/155TuT/PebblePile/pull/29)
+
+郑嘉文已把排序结果接入 CoreAPI。提交时核对来源版本、原话区间和最新修订，候选和依据一起发布。用户改条件后，详情收起旧建议，原决定仍可按编号回查。陈柯男接详情页，在填写反馈时保留当时的决定编号。林叶鑫用首次周四提问复验，核对当时推荐的盖饭和后来实际吃的热汤面。[候选发布与反馈关联 #30](https://github.com/155TuT/PebblePile/pull/30)
 
 ```mermaid
 %%{init: {"flowchart": {"nodeSpacing": 12, "rankSpacing": 32, "padding": 5, "wrappingWidth": 150}}}%%
@@ -100,9 +102,10 @@ flowchart TD
     recoveryCases --> recover
     api --> algorithm["张洋 #9 交饮食算法与排序基线<br/>4 个提问各回放 3 次，原话与顺序通过"]:::ready
     sample --> algorithm
-    recover --> integration["陈飞扬 #8 接入抽取、更新和排序<br/>郑嘉文 #6 核对证据与修订"]
+    recover --> integration["陈飞扬 #8 · Worker 接入抽取、更新和排序<br/>交候选顺序、算法版本和原话位置"]:::ready
     algorithm --> integration
-    integration --> dinner["陈柯男接建议、反馈与纠正<br/>林叶鑫走通晚餐流程"]
+    integration --> candidateReview["郑嘉文 #6 · 来源、码点区间与修订已核对<br/>候选和依据已发布，反馈可关联原决定"]:::ready
+    candidateReview --> dinner["陈柯男接建议、纠正和原决定反馈<br/>林叶鑫复验当时的建议与实际选择"]
     entries --> dinner
     components --> dinner
 
