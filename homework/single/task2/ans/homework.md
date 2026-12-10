@@ -158,7 +158,6 @@ class Arrow:
 
 ### 2. 路径检测：从头部下一格开始逐格扫描
 
-
 核心函数为 `Board.first_collision`（`src/arrow_y2k/model.py`）：
 
 ```python
@@ -189,9 +188,7 @@ def first_collision(self, arrow_id: str) -> Collision | None:
 
 若射线上最多扫描 L 个格子，射线扫描本身是 O(L)。当前实现每次还会构造占用表、查找箭头和计算边界，实际调用成本也包含这些工作，不能把整个函数简单写成只有 O(L)。
 
-
 ### 3. 点击、消除、扣血与重开
-
 
 `GameSession.click` 统一修改单张棋盘的规则状态：
 
@@ -244,6 +241,7 @@ def restart(self) -> None:
 
 按记录顺序复放时，先前剥离的箭头已经移除，剩余箭头只占据当时 U 的格子，所以每一步都合法。生成器还调用独立的规则验证与求解器，不仅信任构造记录。该方法不依赖满盘 Hamilton 路径，适用于任意空洞和断连模板。
 以上说明直接沿用项目架构文档。对应 `generation.py` 的生成流程最终会执行如下检查：
+
 ```python
 board = Board(mask, tuple(arrows))
 certificate = tuple(arrow.id for arrow in arrows)
@@ -259,8 +257,8 @@ return GeneratedLevel(board, solution, str(config.seed))
 
 移除箭头只会删除占用，不会增加任何遮挡；因此一个当前可移除的箭头可以提前移除，而不破坏任何后续合法步骤。求解器反复选取当前可出界箭头并删除即可。若非空棋盘没有任何可移除箭头，第一步已经不存在，当前状态无解。包含自身射线冲突的箭头无法自行解锁，验证时自然失败。
 
-这一论证依赖当前玩法的单调删除规则。若将来加入移动其他箭头、开关门或改变方向，必须重新论证求解器，不能继续沿用本结论。
-`src/arrow_y2k/solver.py` 的求解函数如下：
+这一论证依赖当前玩法的单调删除规则。若将来加入移动其他箭头、开关门或改变方向，必须重新论证求解器，不能继续沿用本结论。`src/arrow_y2k/solver.py` 的求解函数如下：
+
 ```python
 def solve(board: Board) -> Solution:
     remaining = {arrow.id: arrow for arrow in board.arrows}
@@ -275,6 +273,7 @@ def solve(board: Board) -> Solution:
             order.append(arrow_id)
     return Solution(tuple(order), True, ())
 ```
+
 每轮在当前快照里找出可移除的箭头，将它们加入解序列并删除。若没有合法箭头但仍有剩余，就返回无解。提示可以取合法顺序中的下一支，自动演示按顺序驱动游戏；自动演示会标记为辅助局面，不能用来增加正式通关记录。
 
 ### 6. 规则与动画分开，解决连续点击问题
@@ -480,9 +479,7 @@ UI需要复古一点的像素简单outline样式，但仍需基本的共用按�
   - 增加“呼朋唤友”（跟好友游玩xx次）的成就
   - etc.
 
-
 ### 0.4.0
-
 
 按上面规划的分两步走吧，先fix：
 
