@@ -1,0 +1,133 @@
+<svg width="1160" height="1086" viewBox="0 0 1160 1086" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="叫车系统主要分析类、关联、多重性及三种出行方案的泛化关系">
+<title>叫车系统主要分析类、关联、多重性及三种出行方案的泛化关系</title><rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Arial, sans-serif" fill="#162e42" stroke-linejoin="round" stroke-linecap="round">
+<rect x="32" y="30" width="268" height="133" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="33.5" y="31.5" width="265" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="166.0" y="61.0" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">账户</text>
+<polyline points="32.0,76.0 300.0,76.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="47" y="105.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">余额</text>
+<polyline points="32.0,118.0 300.0,118.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="47" y="149.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">充值()、扣款()</text>
+<rect x="443" y="30" width="264" height="133" rx="0" fill="white" stroke="#006c69" stroke-width="2.6"/>
+<rect x="444.5" y="31.5" width="261" height="44" rx="0" fill="#e1f4f0" stroke="none" stroke-width="0"/>
+<text x="575.0" y="61.0" text-anchor="middle" font-size="23" fill="#006c69" font-weight="700">乘客</text>
+<polyline points="443.0,76.0 707.0,76.0" fill="none" stroke="#006c69" stroke-width="2"/>
+<text x="458" y="105.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">乘客编号、联系方式</text>
+<polyline points="443.0,118.0 707.0,118.0" fill="none" stroke="#006c69" stroke-width="1.8"/>
+<text x="458" y="149.0" text-anchor="start" font-size="20" fill="#006c69" font-weight="400">下单()、评价()</text>
+<rect x="852" y="30" width="278" height="133" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="853.5" y="31.5" width="275" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="991.0" y="61.0" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">银行卡</text>
+<polyline points="852.0,76.0 1130.0,76.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="867" y="105.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">卡标识、绑定状态</text>
+<polyline points="852.0,118.0 1130.0,118.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="867" y="149.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">绑定()、支付()</text>
+<polyline points="300.0,98.0 443.0,98.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="707.0,98.0 852.0,98.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<text x="317" y="85.7" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="424" y="85.7" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="725" y="85.7" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="819" y="85.7" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">0..*</text>
+<text x="372" y="126.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">拥有</text>
+<text x="780" y="126.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">绑定</text>
+<rect x="399" y="272" width="352" height="222" rx="0" fill="white" stroke="#006c69" stroke-width="2.6"/>
+<rect x="400.5" y="273.5" width="349" height="44" rx="0" fill="#e1f4f0" stroke="none" stroke-width="0"/>
+<text x="575.0" y="303.1" text-anchor="middle" font-size="23" fill="#006c69" font-weight="700">行程订单</text>
+<polyline points="399.0,318.0 751.0,318.0" fill="none" stroke="#006c69" stroke-width="2"/>
+<text x="414" y="347.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">订单号、呼叫或预约</text>
+<text x="414" y="376.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">起点、目的地、用车时间</text>
+<text x="414" y="405.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">距离、状态、总价</text>
+<polyline points="399.0,418.0 751.0,418.0" fill="none" stroke="#006c69" stroke-width="1.8"/>
+<text x="414" y="449.0" text-anchor="start" font-size="20" fill="#006c69" font-weight="400">计算费用()、完成行程()</text>
+<text x="414" y="478.0" text-anchor="start" font-size="20" fill="#006c69" font-weight="400">结算()</text>
+<polyline points="575.0,163.0 575.0,272.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<text x="550" y="192.7" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="541" y="253.7" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">0..*</text>
+<text x="614" y="224.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">发起</text>
+<rect x="32" y="302" width="268" height="162" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="33.5" y="303.5" width="265" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="166.0" y="333.1" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">支付记录</text>
+<polyline points="32.0,348.0 300.0,348.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="47" y="377.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">支付编号、金额</text>
+<text x="47" y="406.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">支付方式、支付时间</text>
+<polyline points="32.0,419.0 300.0,419.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="47" y="450.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">确认支付()</text>
+<rect x="852" y="302" width="278" height="162" rx="0" fill="white" stroke="#006c69" stroke-width="2.6"/>
+<rect x="853.5" y="303.5" width="275" height="44" rx="0" fill="#e1f4f0" stroke="none" stroke-width="0"/>
+<text x="991.0" y="333.1" text-anchor="middle" font-size="23" fill="#006c69" font-weight="700">司机</text>
+<polyline points="852.0,348.0 1130.0,348.0" fill="none" stroke="#006c69" stroke-width="2"/>
+<text x="867" y="377.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">司机编号、认证状态</text>
+<text x="867" y="406.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">好评率、差评率、名单状态</text>
+<polyline points="852.0,419.0 1130.0,419.0" fill="none" stroke="#006c69" stroke-width="1.8"/>
+<text x="867" y="450.0" text-anchor="start" font-size="20" fill="#006c69" font-weight="400">接单()、更新奖惩()</text>
+<polyline points="300.0,385.0 399.0,385.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="751.0,385.0 852.0,385.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<text x="327" y="370.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">0..1</text>
+<text x="385" y="370.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="777" y="370.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">0..*</text>
+<text x="826" y="370.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">0..1</text>
+<text x="350" y="413.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">结算</text>
+<text x="801" y="413.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">承接</text>
+<rect x="32" y="605" width="268" height="162" rx="0" fill="white" stroke="#006c69" stroke-width="2.6"/>
+<rect x="33.5" y="606.5" width="265" height="44" rx="0" fill="#e1f4f0" stroke="none" stroke-width="0"/>
+<text x="166.0" y="636.0" text-anchor="middle" font-size="23" fill="#006c69" font-weight="700">出行方案（抽象）</text>
+<polyline points="32.0,651.0 300.0,651.0" fill="none" stroke="#006c69" stroke-width="2"/>
+<text x="47" y="680.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">方案编号、名称</text>
+<text x="47" y="709.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">适用条件</text>
+<polyline points="32.0,722.0 300.0,722.0" fill="none" stroke="#006c69" stroke-width="1.8"/>
+<text x="47" y="753.0" text-anchor="start" font-size="20" fill="#006c69" font-weight="400">计算基础费用()</text>
+<rect x="443" y="605" width="264" height="162" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="444.5" y="606.5" width="261" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="575.0" y="636.0" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">评价</text>
+<polyline points="443.0,651.0 707.0,651.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="458" y="680.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">评分、评语</text>
+<text x="458" y="709.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">评价时间</text>
+<polyline points="443.0,722.0 707.0,722.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="458" y="753.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">提交()</text>
+<rect x="852" y="605" width="278" height="162" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="853.5" y="606.5" width="275" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="991.0" y="636.0" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">认证资料</text>
+<polyline points="852.0,651.0 1130.0,651.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="867" y="680.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">身份证信息</text>
+<text x="867" y="709.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">驾驶证信息、审核状态</text>
+<polyline points="852.0,722.0 1130.0,722.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="867" y="753.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">核验()</text>
+<polyline points="459.0,494.0 459.0,542.0 166.0,542.0 166.0,605.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="459.0,494.0 469.0,511.0 459.0,528.0 449.0,511.0" fill="#263e56" stroke="#263e56" stroke-width="2"/>
+<text x="432" y="521.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="146" y="586.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="306" y="527.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">选用</text>
+<polyline points="575.0,494.0 575.0,605.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<text x="552" y="521.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="544" y="589.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">0..1</text>
+<text x="616" y="558.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">产生</text>
+<polyline points="991.0,464.0 991.0,605.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<text x="969" y="492.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">1</text>
+<text x="957" y="589.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">0..1</text>
+<text x="1046" y="545.3" text-anchor="middle" font-size="18" fill="#162e42" font-weight="400">提交</text>
+<rect x="32" y="900" width="268" height="134" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="33.5" y="901.5" width="265" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="166.0" y="931.0" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">快车方案</text>
+<polyline points="32.0,946.0 300.0,946.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="47" y="975.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">所选车型</text>
+<polyline points="32.0,988.0 300.0,988.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="47" y="1019.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">计算基础费用()</text>
+<rect x="441" y="900" width="268" height="134" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="442.5" y="901.5" width="265" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="575.0" y="931.0" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">出租车方案</text>
+<polyline points="441.0,946.0 709.0,946.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="456" y="975.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">调度费</text>
+<polyline points="441.0,988.0 709.0,988.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="456" y="1019.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">计算基础费用()</text>
+<rect x="857" y="900" width="268" height="134" rx="0" fill="white" stroke="#263e56" stroke-width="2.6"/>
+<rect x="858.5" y="901.5" width="265" height="44" rx="0" fill="#f2f6fb" stroke="none" stroke-width="0"/>
+<text x="991.0" y="931.0" text-anchor="middle" font-size="23" fill="#263e56" font-weight="700">顺风车方案</text>
+<polyline points="857.0,946.0 1125.0,946.0" fill="none" stroke="#263e56" stroke-width="2"/>
+<text x="872" y="975.0" text-anchor="start" font-size="20" fill="#162e42" font-weight="400">是否拼车</text>
+<polyline points="857.0,988.0 1125.0,988.0" fill="none" stroke="#263e56" stroke-width="1.8"/>
+<text x="872" y="1019.0" text-anchor="start" font-size="20" fill="#263e56" font-weight="400">计算基础费用()</text>
+<polyline points="575.0,900.0 575.0,837.0 166.0,837.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="991.0,900.0 991.0,837.0 575.0,837.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="166.0,900.0 166.0,768.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="166.0,767.0 156.0,786.0 176.0,786.0" fill="white" stroke="#263e56" stroke-width="2.5"/>
+</g></svg>

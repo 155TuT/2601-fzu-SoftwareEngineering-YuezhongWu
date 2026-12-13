@@ -1,0 +1,79 @@
+<svg width="1080" height="982" viewBox="0 0 1080 982" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2025 年 A 卷综合题 4　打印星号程序控制流图。T 为真，F 为假。">
+<title>2025 年 A 卷综合题 4　打印星号程序控制流图。T 为真，F 为假。</title><rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Arial, sans-serif" fill="#162e42" stroke-linejoin="round" stroke-linecap="round">
+<rect x="155.0" y="22" width="184" height="60" rx="13" fill="#f2f6fb" stroke="#263e56" stroke-width="2.5"/>
+<text x="247" y="59.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">1.  i = 1</text>
+<polygon points="126.0,158.0 247.0,106.0 368.0,158.0 247.0,210.0" fill="#e1f4f0" stroke="#006c69" stroke-width="2.5"/>
+<text x="247" y="165.3" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">2   i &lt; 19</text>
+<rect x="789.0" y="128" width="184" height="60" rx="13" fill="#f2f6fb" stroke="#263e56" stroke-width="2.5"/>
+<text x="881" y="165.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">14.  退出</text>
+<polygon points="126.0,304.0 247.0,252.0 368.0,304.0 247.0,356.0" fill="#e1f4f0" stroke="#006c69" stroke-width="2.5"/>
+<text x="247" y="311.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">3   i ≤ 10</text>
+<rect x="481.0" y="274" width="184" height="60" rx="13" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<text x="573" y="311.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">4.  j = 1</text>
+<polygon points="452.0,436.0 573.0,384.0 694.0,436.0 573.0,488.0" fill="#e1f4f0" stroke="#006c69" stroke-width="2.5"/>
+<text x="573" y="443.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">5   j ≤ i</text>
+<rect x="783.0" y="406" width="248" height="60" rx="13" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<text x="907" y="443.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">6.  打印 *，j++</text>
+<rect x="481.0" y="539" width="184" height="60" rx="13" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<text x="573" y="576.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">7.  换行</text>
+<polygon points="126.0,569.0 247.0,517.0 368.0,569.0 247.0,621.0" fill="#e1f4f0" stroke="#006c69" stroke-width="2.5"/>
+<text x="247" y="576.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">8   i &gt; 10</text>
+<rect x="481.0" y="653" width="184" height="60" rx="13" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<text x="573" y="690.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">9.  j = 10</text>
+<polygon points="452.0,794.0 573.0,742.0 694.0,794.0 573.0,846.0" fill="#e1f4f0" stroke="#006c69" stroke-width="2.5"/>
+<text x="573" y="801.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">10   j &gt; i − 9</text>
+<rect x="783.0" y="764" width="248" height="60" rx="13" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<text x="907" y="801.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">11.  打印 *，j−−</text>
+<rect x="481.0" y="892" width="184" height="60" rx="13" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<text x="573" y="929.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">12.  换行</text>
+<rect x="155.0" y="892" width="184" height="60" rx="13" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<text x="247" y="929.7" text-anchor="middle" font-size="22" fill="#162e42" font-weight="700">13.  i++</text>
+<polyline points="247.0,82.0 247.0,105.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="247.0,106.0 253.4,93.0 240.6,93.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<polyline points="368.0,158.0 788.0,158.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="789.0,158.0 776.0,151.6 776.0,164.4" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="406" y="141.3" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">F</text>
+<polyline points="247.0,210.0 247.0,251.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="247.0,252.0 253.4,239.0 240.6,239.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="272" y="237.3" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">T</text>
+<polyline points="368.0,304.0 480.0,304.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="481.0,304.0 468.0,297.6 468.0,310.4" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="402" y="287.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">T</text>
+<polyline points="247.0,356.0 247.0,516.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="247.0,517.0 253.4,504.0 240.6,504.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="272" y="397.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">F</text>
+<polyline points="573.0,334.0 573.0,383.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="573.0,384.0 579.4,371.0 566.6,371.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<polyline points="694.0,436.0 782.0,436.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="783.0,436.0 770.0,429.6 770.0,442.4" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="731" y="418.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">T</text>
+<polyline points="907.0,406.0 907.0,353.0 689.0,353.0 636.7,410.3" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="636.0,411.0 649.5,405.7 640.0,397.1" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<polyline points="573.0,488.0 573.0,538.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="573.0,539.0 579.4,526.0 566.6,526.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="597" y="517.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">F</text>
+<polyline points="481.0,569.0 369.0,569.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="368.0,569.0 381.0,575.4 381.0,562.6" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<polyline points="311.0,595.0 383.0,627.0 383.0,683.0 480.0,683.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="481.0,683.0 468.0,676.6 468.0,689.4" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="410" y="651.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">T</text>
+<polyline points="247.0,621.0 247.0,891.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="247.0,892.0 253.4,879.0 240.6,879.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="272" y="658.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">F</text>
+<polyline points="573.0,713.0 573.0,741.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="573.0,742.0 579.4,729.0 566.6,729.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<polyline points="694.0,794.0 782.0,794.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="783.0,794.0 770.0,787.6 770.0,800.4" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="730" y="777.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">T</text>
+<polyline points="907.0,764.0 907.0,711.0 689.0,711.0 636.7,768.3" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="636.0,769.0 649.5,763.7 640.0,755.1" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<polyline points="573.0,846.0 573.0,891.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="573.0,892.0 579.4,879.0 566.6,879.0" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="597" y="871.4" text-anchor="middle" font-size="21" fill="#006c69" font-weight="700">F</text>
+<polyline points="481.0,922.0 340.0,922.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="339.0,922.0 352.0,928.4 352.0,915.6" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<polyline points="155.0,922.0 54.0,922.0 54.0,158.0 125.0,158.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="126.0,158.0 113.0,151.6 113.0,164.4" fill="#263e56" stroke="#263e56" stroke-width="1"/>
+<text x="812" y="60.0" text-anchor="middle" font-size="20" fill="#435d74" font-weight="400">T  条件成立       F  条件不成立</text>
+</g></svg>

@@ -1,0 +1,111 @@
+<svg width="1260" height="1170" viewBox="0 0 1260 1170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="叫车系统用例图。乘客发起用车、结算和评价，司机认证并接单，银行处理绑卡和扣款。">
+<title>叫车系统用例图。乘客发起用车、结算和评价，司机认证并接单，银行处理绑卡和扣款。</title><rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Arial, sans-serif" fill="#162e42" stroke-linejoin="round" stroke-linecap="round">
+<rect x="140" y="14" width="956" height="1140" rx="8" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="164" y="56.8" text-anchor="start" font-size="25" fill="#263e56" font-weight="700">叫车系统</text>
+<circle cx="68" cy="394" r="15" fill="white" stroke="#263e56" stroke-width="3"/>
+<polyline points="68.0,409.0 68.0,448.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<polyline points="41.0,424.0 95.0,424.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<polyline points="48.0,476.0 68.0,448.0 88.0,476.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<text x="68" y="508.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">乘客</text>
+<circle cx="68" cy="1002" r="15" fill="white" stroke="#263e56" stroke-width="3"/>
+<polyline points="68.0,1017.0 68.0,1056.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<polyline points="41.0,1032.0 95.0,1032.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<polyline points="48.0,1084.0 68.0,1056.0 88.0,1084.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<text x="68" y="1116.3" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">司机</text>
+<circle cx="1174" cy="610" r="15" fill="white" stroke="#263e56" stroke-width="3"/>
+<polyline points="1174.0,625.0 1174.0,664.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<polyline points="1147.0,640.0 1201.0,640.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<polyline points="1154.0,692.0 1174.0,664.0 1194.0,692.0" fill="none" stroke="#263e56" stroke-width="3"/>
+<text x="1174" y="724.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">银行系统</text>
+<polyline points="100.0,425.0 198.0,183.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="100.0,425.0 192.0,444.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="100.0,425.0 510.0,650.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="100.0,425.0 510.0,735.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="100.0,425.0 188.0,860.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="100.0,1032.0 181.0,994.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="100.0,1032.0 175.0,1100.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<ellipse cx="300" cy="183" rx="102.0" ry="35" fill="#e1f4f0" stroke="#006c69" stroke-width="2.4"/>
+<text x="300" y="190.3" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">呼叫或预约</text>
+<ellipse cx="601" cy="76" rx="90.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="601" y="83.3" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">快车</text>
+<ellipse cx="953" cy="76" rx="112.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="83.3" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">选择车型</text>
+<polyline points="841.0,76.0 692.0,76.0" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="704.0,83.0 691.0,76.0 704.0,69.0" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="766" y="63.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«extend»</text>
+<ellipse cx="601" cy="183" rx="90.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="601" y="190.3" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">出租车</text>
+<ellipse cx="953" cy="183" rx="112.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="190.3" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">添加调度费</text>
+<polyline points="841.0,183.0 692.0,183.0" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="704.0,190.0 691.0,183.0 704.0,176.0" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="766" y="170.7" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«extend»</text>
+<ellipse cx="601" cy="290" rx="90.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="601" y="297.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">顺风车</text>
+<ellipse cx="953" cy="290" rx="112.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="297.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">选择是否拼车</text>
+<polyline points="841.0,290.0 692.0,290.0" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="704.0,297.0 691.0,290.0 704.0,283.0" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="766" y="277.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«extend»</text>
+<polyline points="511.0,76.0 456.0,76.0 456.0,290.0 511.0,290.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="511.0,183.0 403.0,183.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="402.0,183.0 421.0,193.0 421.0,173.0" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<ellipse cx="300" cy="444" rx="108.0" ry="35" fill="#e1f4f0" stroke="#006c69" stroke-width="2.4"/>
+<text x="300" y="451.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">到达后结算</text>
+<ellipse cx="612" cy="393" rx="102.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="612" y="400.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">计算总费用</text>
+<ellipse cx="953" cy="393" rx="112.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="400.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">高峰上浮 40%</text>
+<polyline points="841.0,393.0 715.0,393.0" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="727.0,400.0 714.0,393.0 727.0,386.0" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="777" y="379.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«extend»</text>
+<text x="777" y="420.9" text-anchor="middle" font-size="17" fill="#435d74" font-weight="400">高峰时段</text>
+<polyline points="389.0,424.0 518.0,408.1" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="505.2,402.6 519.0,408.0 507.0,416.5" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="451" y="398.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«include»</text>
+<ellipse cx="612" cy="533" rx="102.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="612" y="540.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">支付车费</text>
+<polyline points="378.0,468.0 521.1,515.7" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="511.9,505.2 522.0,516.0 507.5,518.5" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="469" y="477.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«include»</text>
+<ellipse cx="953" cy="497" rx="109.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="504.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">余额支付</text>
+<ellipse cx="953" cy="582" rx="109.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="589.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">银行卡扣款</text>
+<polyline points="844.0,497.0 786.0,497.0 786.0,582.0 844.0,582.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="786.0,533.0 715.0,533.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<polygon points="714.0,533.0 733.0,543.0 733.0,523.0" fill="white" stroke="#263e56" stroke-width="2.5"/>
+<polyline points="1062.0,582.0 1143.0,640.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<ellipse cx="612" cy="650" rx="102.0" ry="35" fill="#e1f4f0" stroke="#006c69" stroke-width="2.4"/>
+<text x="612" y="657.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">账户充值</text>
+<ellipse cx="612" cy="735" rx="102.0" ry="35" fill="#e1f4f0" stroke="#006c69" stroke-width="2.4"/>
+<text x="612" y="742.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">绑定银行卡</text>
+<polyline points="714.0,735.0 1040.0,735.0 1143.0,640.0" fill="none" stroke="#263e56" stroke-width="2.5"/>
+<ellipse cx="300" cy="860" rx="112.0" ry="35" fill="#e1f4f0" stroke="#006c69" stroke-width="2.4"/>
+<text x="300" y="867.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">评价司机</text>
+<ellipse cx="612" cy="860" rx="110.5" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="612" y="867.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">更新评价与奖惩</text>
+<polyline points="412.0,860.0 500.5,860.0" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="488.5,853.0 501.5,860.0 488.5,867.0" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="456" y="843.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«include»</text>
+<ellipse cx="953" cy="816" rx="110.5" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="823.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">差评率高时拉黑</text>
+<ellipse cx="953" cy="909" rx="110.5" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="953" y="916.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">好评率高时推荐</text>
+<polyline points="852.0,831.0 711.0,842.9" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="723.5,848.9 710.0,843.0 722.4,834.9" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="782" y="813.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«extend»</text>
+<polyline points="853.0,894.0 710.0,877.1" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="721.1,885.5 709.0,877.0 722.7,871.6" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="785" y="868.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«extend»</text>
+<ellipse cx="300" cy="994" rx="119.0" ry="35" fill="#e1f4f0" stroke="#006c69" stroke-width="2.4"/>
+<text x="300" y="1001.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">申请司机认证</text>
+<ellipse cx="681" cy="994" rx="143.0" ry="35" fill="white" stroke="#263e56" stroke-width="2.4"/>
+<text x="681" y="1001.4" text-anchor="middle" font-size="21" fill="#162e42" font-weight="400">核验身份证及驾驶证</text>
+<polyline points="419.0,994.0 537.0,994.0" fill="none" stroke="#006c69" stroke-width="2.5" stroke-dasharray="9 7"/>
+<polyline points="525.0,987.0 538.0,994.0 525.0,1001.0" fill="none" stroke="#006c69" stroke-width="2.5"/>
+<text x="478" y="977.6" text-anchor="middle" font-size="19" fill="#006c69" font-weight="700">«include»</text>
+<ellipse cx="300" cy="1100" rx="125.0" ry="35" fill="#e1f4f0" stroke="#006c69" stroke-width="2.4"/>
+<text x="300" y="1107.3" text-anchor="middle" font-size="21" fill="#162e42" font-weight="700">接单并完成行程</text>
+</g></svg>
